@@ -1,0 +1,14 @@
+f:\Codex\CodingPractice\bin\Debug\net9.0\CodingPractice.exe
+F:\Codex\CodingPractice\bin\Debug\net9.0\CodingPractice.deps.json
+F:\Codex\CodingPractice\bin\Debug\net9.0\CodingPractice.runtimeconfig.json
+f:\Codex\CodingPractice\bin\Debug\net9.0\CodingPractice.dll
+f:\Codex\CodingPractice\bin\Debug\net9.0\CodingPractice.pdb
+f:\Codex\CodingPractice\obj\Debug\net9.0\CodingPractice.GeneratedMSBuildEditorConfig.editorconfig
+f:\Codex\CodingPractice\obj\Debug\net9.0\CodingPractice.AssemblyInfoInputs.cache
+f:\Codex\CodingPractice\obj\Debug\net9.0\CodingPractice.AssemblyInfo.cs
+f:\Codex\CodingPractice\obj\Debug\net9.0\CodingPractice.csproj.CoreCompileInputs.cache
+f:\Codex\CodingPractice\obj\Debug\net9.0\CodingPractice.dll
+f:\Codex\CodingPractice\obj\Debug\net9.0\refint\CodingPractice.dll
+f:\Codex\CodingPractice\obj\Debug\net9.0\CodingPractice.pdb
+F:\Codex\CodingPractice\obj\Debug\net9.0\CodingPractice.genruntimeconfig.cache
+F:\Codex\CodingPractice\obj\Debug\net9.0\ref\CodingPractice.dll

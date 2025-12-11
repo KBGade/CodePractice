@@ -1,0 +1,6 @@
+<logSettings>
+<!-- File name pattern: Prefix + _ + date (yyyyMMdd) + .log -->
+<fileNameFormat>CodingPracticeLog_{0:yyyyMMdd}.log</fileNameFormat>
+<!-- Either absolute path or folder relative to EXE -->
+<logFolder>F:\Codex\Logs</logFolder>
+</logSettings>
